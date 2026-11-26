@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Arquivos gerados pela compilação
+bin/
+obj/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Configurações locais
+*.local.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
